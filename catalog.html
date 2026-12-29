@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS-CSE24 — Exercise Catalog</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.6;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.75rem;
+    }
+    a {
+      display: block;
+      padding: 0.75rem 1rem;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover, a:focus {
+      border-color: #2563eb;
+      background: #eff6ff;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>CSS-CSE24 Exercises</h1>
+    <p>Navigate all CSS3 styling demos and layout assignments.</p>
+    <nav aria-label="CSS exercises">
+      <ul>
+        <li><a href="index.html">Selectors Demo (index.html)</a></li>
+        <li><a href="class.html">Class Selectors (class.html)</a></li>
+        <li><a href="class2.html">Layout Styling (class2.html)</a></li>
+        <li><a href="assignmentt.html">CSS Assignment 1</a></li>
+        <li><a href="assignment2css.html">CSS Assignment 2</a></li>
+        <li><a href="flixfox.html">Flixfox UI Layout</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>
